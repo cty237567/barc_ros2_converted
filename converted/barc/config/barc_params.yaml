@@ -1,0 +1,49 @@
+/**:
+  ros__parameters:
+    # Vehicle parameters
+    lf: 0.125
+    lr: 0.125
+    m: 1.98
+    Iz: 0.03
+    Cf: 60.0
+    Cr: 60.0
+    mu: 0.05
+    
+    # Control parameters
+    N: 20
+    control:
+      mode: "simulation"
+      N: 20
+    
+    # Track parameters
+    halfWidth: 0.8
+    
+    # Simulator parameters
+    simulator:
+      init_vx: 0.2
+      dt: 0.01
+      lowLevelDyn: false
+      gps_freq_update: 5.0
+      delay_a: 0.00
+      delay_df: 0.00
+      c_f: 60.0
+      B: 1.0
+      C: 1.0
+      mu: 0.05
+      ax_std: 0.0
+      ay_std: 0.0
+      psiDot_std: 0.0
+      psi_std: 0.0
+      n_bound: 3.0
+      x_std: 0.0
+      y_std: 0.0
+      v_std: 0.0
+    
+    # Trajectory planner parameters
+    TrajectoryPlanner:
+      max_vel: 3.0
+      Planning_Track: 1
+    
+    # Visualization parameters
+    visualization:
+      plotGPS: false

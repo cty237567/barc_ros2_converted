@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>marvelmind_nav</name>
+  <version>1.1.0</version> <!-- Incremented for ROS 2 port -->
+  <description>Marvelmind local navigation system (ROS 2 Port)</description>
+  <maintainer email="smoker77@gmail.com">smoker77</maintainer>
+  <license>BSD</license>
+  <url type="website">http://marvelmind.com</url>
+  <author email="smoker77@gmail.com">smoker77</author>
+
+  <!-- Changed build tool from catkin to ament_cmake -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- ROS 2 dependencies -->
+  <depend>rclcpp</depend>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>visualization_msgs</depend>
+
+  <!-- Dependencies for custom message generation -->
+  <build_depend>rosidl_default_generators</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <!-- Declaring this as an ament_cmake package -->
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
