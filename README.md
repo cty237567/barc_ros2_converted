@@ -67,53 +67,7 @@ This repository contains the converted ROS 2 packages for the Berkeley Autonomou
 
 ## Authors
 - Original BARC: Berkeley AutoRace Team
-- ROS 2 Conversion: [Your Name]
-
-## License
-MIT License (as per original BARC project)
-EOF
-
-# Create .gitignore
-cat > .gitignore << 'EOF'
-# ROS 2 build artifacts
-build/
-install/
-log/
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-.venv/
-venv/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Temporary files
-*.tmp
-*.bak
-*.orig
-EOF
-
-# Create CHANGELOG
-cat > CHANGELOG.md << 'EOF'
-# Changelog
-
-All notable changes to the BARC ROS 2 conversion project.
-
-## [1.0.0] - 2024-01-XX
+- ROS 2 Conversion: [.....X)...]
 
 ### Added
 - Complete ROS 2 Humble conversion of BARC autonomous racing system
